@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/musketeerhd" target="blank"><img src="https://img.shields.io/twitter/follow/musketeerhd?logo=twitter&style=for-the-badge" alt="musketeerhd" /></a> </p>
 
-- 🌱 I’m currently learning **Cloud Computing**
+- 🌱 I’m currently learning **IT Security Engineer / Security Hardening**
 
 - 👨‍💻 All of my projects are available at [https://github.com/MusketeerHD](https://github.com/MusketeerHD)
 
